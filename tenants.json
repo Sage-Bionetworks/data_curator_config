@@ -1,9 +1,3 @@
 {
-  "tenants": [
-    {
-      "name":"VEOIBD",
-      "synapse_asset_view":"syn51397378",
-      "config_location":"VEOIBD/dca_config.json"
-    }
-  ]
+  "tenants": []
 }
